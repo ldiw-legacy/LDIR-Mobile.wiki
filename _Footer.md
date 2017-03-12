@@ -1,4 +1,4 @@
-Follow along and join the cause!
+Join the cause and let's clean up the World together!
 
 * GitHub: https://github.com/letsdoitworld
 * Facebook: https://www.facebook.com/letsdoitworld
